@@ -17,7 +17,9 @@ content:
           - name: title
             type: string
           - name: body
-            type: raw
+            type: code
+            options:
+              format: html
           - name: share-title
             label: share-title (SEO - If not provided, then page/post "title" or website title will be used.)
             type: string
@@ -29,7 +31,7 @@ content:
             type: image
           - name: social-share
             type: boolean
-            default: false    
+            default: false
       - name: contact
         label: contact.md
         type: file
@@ -46,7 +48,7 @@ content:
           - name: date
             type: date
           - name: last-updated
-            type: date      
+            type: date
           - name: cover-img
             type: image
           - name: thumbnail-img
@@ -61,9 +63,11 @@ content:
             type: boolean
             default: true
     #      - name: published
-    #        type: boolean        
+    #        type: boolean
           - name: body
-            type: raw
+            type: code
+            options:
+              format: markdown
           - name: share-title
             label: share-title (SEO - If not provided, then page/post "title" or website title will be used.)
             type: string
@@ -75,7 +79,7 @@ content:
             type: image
           - name: social-share
             type: boolean
-            default: false            
+            default: false
       - name: error
         label: 404.html
         type: file
@@ -88,7 +92,9 @@ content:
           - name: permalink
             type: string
           - name: body
-            type: raw
+            type: code
+            options:
+              format: html
           - name: share-title
             label: share-title (SEO - If not provided, then page/post "title" or website title will be used.)
             type: string
@@ -100,7 +106,7 @@ content:
             type: image
           - name: social-share
             type: boolean
-            default: false    
+            default: false
       - name: head-extra
         label: _includes/head-extra.html
         type: file
@@ -136,7 +142,7 @@ content:
       - name: date
         type: date
       - name: last-updated
-        type: date      
+        type: date
       - name: cover-img
         type: image
       - name: thumbnail-img
@@ -151,7 +157,7 @@ content:
         type: boolean
         default: true
 #      - name: published
-#        type: boolean        
+#        type: boolean
       - name: body
         type: rich-text
       - name: share-title
@@ -161,7 +167,7 @@ content:
         label: share-description (SEO - If not provided, then "subtitle" will be used.)
         type: string
       - name: share-img
-        label: share-img (SEO - If not provided, then "cover-img" or "thumbnail-img will" be used.)
+        label: share-img (SEO - If not provided, then "cover-img" or "thumbnail-img" will be used.)
         type: image
       - name: social-share
         type: boolean
@@ -184,7 +190,7 @@ content:
       - name: date
         type: date
       - name: last-updated
-        type: date      
+        type: date
       - name: cover-img
         type: image
       - name: thumbnail-img
@@ -199,7 +205,7 @@ content:
         type: boolean
         default: true
 #      - name: published
-#        type: boolean        
+#        type: boolean
       - name: body
         type: rich-text
       - name: share-title
@@ -209,7 +215,7 @@ content:
         label: share-description (SEO - If not provided, then "subtitle" will be used.)
         type: string
       - name: share-img
-        label: share-img (SEO - If not provided, then "cover-img" or "thumbnail-img will" be used.)
+        label: share-img (SEO - If not provided, then "cover-img" or "thumbnail-img" will be used.)
         type: image
       - name: social-share
         type: boolean
@@ -230,46 +236,50 @@ content:
         label: CSS
         type: group
         items:
-        - name: custom.css
-          type: file
-          path: assets/css/custom.css
-          format: code        
-        - name: beautifuljekyll-minimal.css
-          type: file
-          path: assets/css/beautifuljekyll-minimal.css
-          format: code
-        - name: beautifuljekyll.css
-          type: file
-          path: assets/css/beautifuljekyll.css
-          format: code
-        - name: bootstrap-social.css
-          type: file
-          path: assets/css/bootstrap-social.css
-          format: code
-        - name: beautifuljekyll.css
-          type: file
-          path: assets/css/beautifuljekyll.css
-          format: code
-        - name: pygment_highlights.css
-          type: file
-          path: assets/css/pygment_highlights.css
-          format: code    
+          - name: custom-css
+            label: custom.css
+            type: file
+            path: assets/css/custom.css
+            format: code
+          - name: beautifuljekyll-minimal-css
+            label: beautifuljekyll-minimal.css
+            type: file
+            path: assets/css/beautifuljekyll-minimal.css
+            format: code
+          - name: beautifuljekyll-css
+            label: beautifuljekyll.css
+            type: file
+            path: assets/css/beautifuljekyll.css
+            format: code
+          - name: bootstrap-social-css
+            label: bootstrap-social.css
+            type: file
+            path: assets/css/bootstrap-social.css
+            format: code
+          - name: pygment_highlights-css
+            label: pygment_highlights.css
+            type: file
+            path: assets/css/pygment_highlights.css
+            format: code
       - name: js
         label: JS
         type: group
         items:
-        - name: custom.js
-          type: file
-          path: assets/js/custom.js
-          format: code       
-        - name: beautifuljekyll.js
-          type: file
-          path: assets/js/beautifuljekyll.js
-          format: code
-        - name: staticman.js
-          type: file
-          path: assets/js/staticman.js
-          format: code 
+          - name: custom-js
+            label: custom.js
+            type: file
+            path: assets/js/custom.js
+            format: code
+          - name: beautifuljekyll-js
+            label: beautifuljekyll.js
+            type: file
+            path: assets/js/beautifuljekyll.js
+            format: code
+          - name: staticman-js
+            label: staticman.js
+            type: file
+            path: assets/js/staticman.js
+            format: code
 #
 # MEDIA
 media:
